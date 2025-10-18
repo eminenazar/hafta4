@@ -1,0 +1,28 @@
+create database loan;
+go
+use loan;
+go
+create table costumer(
+costumer_id int primary key,
+costumer_adres varchar(20),
+costumer_name varchar(20));
+create table costumer2(
+costumer_id int primary key,
+costumer_adres varchar(20),
+costumer_name varchar(20));
+create table costumer3(
+costumer_id int primary key,
+costumer_adres varchar(20),
+costumer_name varchar(20));
+create table collector(
+collector_id int primary key,
+collector_name varchar(20));
+create table loan_contract(
+contract_id int primary key,
+DataContractStarts datetime,
+DataContractsEnds datetime,
+İntrestRate int,
+LoanAmount int,
+LoanPaymentAmountDue int,
+LoanPaymentFrequency int,
+LoanPaymentDueDate datetime);
